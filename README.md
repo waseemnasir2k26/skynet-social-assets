@@ -4,7 +4,7 @@ Public asset bucket for SkynetLabs social posts — carousel slides, social card
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 ## Work with SkynetLabs
 
